@@ -1,5 +1,5 @@
 
-# Project Title
+# fpga-gamepad
 
 ## 1. Project Information
 
