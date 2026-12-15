@@ -1,0 +1,5 @@
+i<>.\src\2ff.v
+i<>.\src\testbench_ff2.v
+i<>.\src\TestBench\ff2_TB.v
+i<>.\src\debouncer.v
+i<>.\src\TestBench\debouncer_TB.v

@@ -1,0 +1,4 @@
+.\src\src\debouncer.v
+.\src\src\ff2.v
+.\src\testbench\ff2_TB.v
+.\src\testbench\debouncer_TB.v

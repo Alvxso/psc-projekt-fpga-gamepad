@@ -1,0 +1,40 @@
+# Skompilowana biblioteka projektu (pliki .mgf, .lib oraz podfolder slp z .dll)
+D:\Activehdl\my_designs\gamepad\gamepad\gamepad
+/gamepad/gamepad/slp
+
+
+library.cfg
+gamepad/projlib.cfg
+
+
+gamepad/src/testbench/*_settings.txt
+
+
+
+# Foldery kompilacji i logów Active-HDL
+compile/
+log/
+
+# Pliki i katalogi przebiegów symulacji (waveforms)
+*.asdb
+*.asdbw/
+*.awc
+*.vcd
+*.wlf
+
+# Stan okien i lokalne ustawienia interfejsu (zmieniają się przy każdym otwarciu)
+*.wsp
+
+# Pozostałe pliki tymczasowe i generowane automatycznie
+*.mgf
+*.lib
+*.log
+*.erf
+*.sth
+*.bak
+*.tmp
+*~
+
+# Pliki systemowe
+Thumbs.db
+.DS_Store

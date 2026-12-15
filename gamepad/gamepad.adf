@@ -1,0 +1,85 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=gamepad
+[Library]
+gamepad=.\gamepad\gamepad.lib
+[$LibMap$]
+gamepad=.
+Active_lib=
+[SYNTHESIS]
+SYNTH_DONT_RUN_SYNTHESIS=0
+[IMPLEMENTATION]
+IMPL_DONT_RUN_LOGIC_OPTIMIZATION=0
+IMPL_DONT_RUN_POWER_OPTIMIZATION=1
+IMPL_DONT_RUN_PLACE=0
+IMPL_DONT_RUN_POST_PLACE_POWER_OPTIMIZATION=0
+IMPL_DONT_RUN_PLACED_NETLIST_OPTIMIZATION=1
+IMPL_DONT_RUN_ROUTE=0
+IMPL_DONT_RUN_ROUTED_NETLIST_OPTIMIZATION=1
+IMPL_DONT_RUN_BITSTREAM_DEVICE_IMAGE=0
+FLOW_STEPS_RESET=0
+UCF=
+[Settings]
+RUN_MODE_SYNTH=1
+FLOW_TYPE=HDL
+LANGUAGE=VERILOG
+REFRESH_FLOW=1
+FLOWTOOLS=IMPL_WITH_SYNTH
+ON_SERVERFARM_SYNTH=0
+ON_SERVERFARM_IMPL=0
+ON_SERVERFARM_SIM=0
+NoTimingChecks=0
+NoTchkMsg=0
+EnableXtrace=0
+ENABLE_ADV_DATAFLOW=0
+SplitNetVectors=0
+disable_toggle_notifier_registers=0
+RetvalMemorySize=32
+StackMemorySize=32
+resolution=1 ps
+VsimAdditionalOptions=
+delta_iterations_limit=5000
+WireDelay=2
+[LocalVerilogSets]
+VerilogLanguage=5
+WarningPrnLevel=1
+OptimizationLevel=2
+ProtectLevel=0
+Strict=0
+VerilogNoSpecify=0
+EnableDebug=1
+ErrorOutputLimit=0
+MonitoringOfEventsUDP=0
+InitialRegsValue=X
+HasInitialRegsValue=0
+EnableSLP=0
+SlpReuseModelEnable=0
+RandomNumberGeneratorSeedType=Default
+RandomNumberGeneratorValueSeed=1
+[verilog]
+timescale/unit=1ps
+timescale/precision=1ps
+check_syntax_only=0
+identifiers_to_uppercase=0
+timescale/enable=0
+[Files]
+src/debouncer.v=-1
+src/ff2.v=-1
+testbench/ff2_TB.v=-1
+testbench/ff2_TB_runtest.do=-1
+testbench/debouncer_TB.v=-1
+testbench/debouncer_TB_runtest.do=-1
+[Files.Data]
+.\src\src\debouncer.v=Verilog Source Code
+.\src\src\ff2.v=Verilog Source Code
+.\src\testbench\ff2_TB.v=Verilog Test Bench
+.\src\testbench\ff2_TB_runtest.do=Macro
+.\src\testbench\debouncer_TB.v=Verilog Test Bench
+.\src\testbench\debouncer_TB_runtest.do=Macro
+[Groups]
+src=1
+testbench=1
