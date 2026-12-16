@@ -5,7 +5,7 @@
 
 | Parameter | Description |
 |---|---|
-| Author | Krystian Łuczyński |
+| Author | K Ł |
 | University | AGH University of Krakow |
 | Course | Digital Systems Design |
 | Academic Year | 2026/2027 |
